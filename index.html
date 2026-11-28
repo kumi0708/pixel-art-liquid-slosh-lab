@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pixel-Art Potion Liquid Slosh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 data-i18n="title"></h1>
+    <button id="lang" class="lang"></button>
+  </header>
+  <p class="lead" data-i18n="lead"></p>
+
+  <main>
+    <section id="stage">
+      <canvas id="game"></canvas>
+      <p class="hint" data-i18n="hint"></p>
+      <p id="legend" class="legend" data-i18n="legend" hidden></p>
+    </section>
+
+    <aside class="panel">
+      <div class="card readout">
+        <h2 data-i18n="readout"></h2>
+        <div class="name" id="r-name"></div>
+        <dl>
+          <dt data-i18n="angle"></dt><dd id="r-angle"></dd>
+          <dt data-i18n="bob"></dt><dd id="r-bob"></dd>
+          <dt data-i18n="pixels"></dt><dd id="r-pixels"></dd>
+        </dl>
+        <canvas id="scope" width="480" height="120"></canvas>
+        <small data-i18n="scope"></small>
+      </div>
+
+      <div class="card">
+        <div class="buttons">
+          <button id="b-knock" data-i18n="knock"></button>
+          <button id="b-test" data-i18n="test"></button>
+        </div>
+        <label class="slider"><span data-i18n="fill"></span><b id="v-fill"></b>
+          <input id="s-fill" type="range" min="0.05" max="0.95" step="0.01" /></label>
+      </div>
+
+      <div class="card">
+        <h2 data-i18n="sim"></h2>
+        <label class="check"><input id="c-enabled" type="checkbox" /><span data-i18n="enabled"></span></label>
+        <label class="check"><input id="c-flatZone" type="checkbox" /><span data-i18n="flatZone"></span></label>
+        <label class="check"><input id="c-leanVel" type="checkbox" /><span data-i18n="leanVel"></span></label>
+        <label class="check"><input id="c-slow" type="checkbox" /><span data-i18n="slow"></span></label>
+        <h2 data-i18n="debug"></h2>
+        <label class="check"><input id="c-bands" type="checkbox" /><span data-i18n="bands"></span></label>
+        <label class="check"><input id="c-line" type="checkbox" /><span data-i18n="line"></span></label>
+      </div>
+
+      <div class="card">
+        <h2 data-i18n="springs"></h2>
+        <label class="slider"><span data-i18n="tiltHz"></span><b id="v-tiltHz"></b>
+          <input id="s-tiltHz" type="range" min="0.3" max="5" step="0.05" /></label>
+        <label class="slider"><span data-i18n="tiltDamp"></span><b id="v-tiltDamp"></b>
+          <input id="s-tiltDamp" type="range" min="0.01" max="1" step="0.01" /></label>
+        <label class="slider"><span data-i18n="bobHz"></span><b id="v-bobHz"></b>
+          <input id="s-bobHz" type="range" min="0.5" max="8" step="0.05" /></label>
+        <label class="slider"><span data-i18n="bobDamp"></span><b id="v-bobDamp"></b>
+          <input id="s-bobDamp" type="range" min="0.01" max="1" step="0.01" /></label>
+        <label class="slider"><span data-i18n="leanAccel"></span><b id="v-leanAccel"></b>
+          <input id="s-leanAccel" type="range" min="400" max="8000" step="50" /></label>
+        <button id="b-reset" data-i18n="reset"></button>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <a href="https://github.com/kumi0708/pixel-art-liquid-slosh-lab" data-i18n="repo"></a>
+    ・
+    <a href="https://www.spritecook.ai/blog/pixel-art-potion-liquid-slosh" data-i18n="credit"></a>
+  </footer>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

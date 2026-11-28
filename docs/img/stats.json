@@ -1,0 +1,102 @@
+{
+  "tiltCounts": [
+    {
+      "tilt": -1.2,
+      "deg": -43.2,
+      "filled": 314,
+      "amount": 314
+    },
+    {
+      "tilt": -0.6,
+      "deg": -29.6,
+      "filled": 314,
+      "amount": 314
+    },
+    {
+      "tilt": -0.25,
+      "deg": -13.9,
+      "filled": 314,
+      "amount": 314
+    },
+    {
+      "tilt": 0,
+      "deg": 0,
+      "filled": 303,
+      "amount": 314
+    },
+    {
+      "tilt": 0.25,
+      "deg": 13.9,
+      "filled": 314,
+      "amount": 314
+    },
+    {
+      "tilt": 0.6,
+      "deg": 29.6,
+      "filled": 314,
+      "amount": 314
+    },
+    {
+      "tilt": 1.2,
+      "deg": 43.2,
+      "filled": 314,
+      "amount": 314
+    }
+  ],
+  "searchLog": [
+    {
+      "mid": 22,
+      "count": 400
+    },
+    {
+      "mid": 77,
+      "count": 0
+    },
+    {
+      "mid": 49.5,
+      "count": 0
+    },
+    {
+      "mid": 35.75,
+      "count": 107
+    },
+    {
+      "mid": 28.88,
+      "count": 256
+    },
+    {
+      "mid": 25.44,
+      "count": 330
+    },
+    {
+      "mid": 27.16,
+      "count": 292
+    },
+    {
+      "mid": 26.3,
+      "count": 311
+    },
+    {
+      "mid": 25.87,
+      "count": 321
+    },
+    {
+      "mid": 26.08,
+      "count": 315
+    },
+    {
+      "mid": 26.19,
+      "count": 312
+    },
+    {
+      "mid": 26.14,
+      "count": 313
+    }
+  ],
+  "springStats": {
+    "maxDeg": "44.2",
+    "maxBobAfterLanding": "1.44",
+    "flatForGoodAt": "3.95",
+    "sideChangesWhileHeld": 3
+  }
+}
